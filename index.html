@@ -1,0 +1,729 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090d0b">
+    <meta name="description" content="Explore the personal portfolio of Aschalew Gizaw, Full-Stack Developer. Discover projects, programming skills, and creative technology.">
+    <meta property="og:title" content="Aschalew Gizaw | Full-Stack Developer">
+    <meta property="og:description" content="Creativity meets technology. Explore my digital world.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Aschalew.jpg">
+    <meta name="author" content="Aschalew Gizaw">
+    <meta name="robots" content="index, follow">
+
+    <title>Aschalew Gizaw | Full-Stack Developer</title>
+
+    <link rel="icon" href="Aschalew.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page-loader" id="loader">
+        <div class="loader-logo">AG<span>.</span></div>
+        <div class="loader-line"><span></span></div>
+        <p>INITIALIZING DIGITAL WORLD</p>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="particles" id="particles"></div>
+
+    <header class="header" id="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                AG<span>.</span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Project</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#me" class="nav-link">Me</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="#contact" class="nav-contact">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero section" id="home">
+            <div class="hero-bg-circle circle-one"></div>
+            <div class="hero-bg-circle circle-two"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+
+                    <div class="availability">
+                        <span class="status-dot"></span>
+                        EXPLORING THE WORLD OF TECHNOLOGY
+                    </div>
+
+                    <p class="hero-intro">HELLO, WELCOME TO MY WORLD</p>
+
+                    <h1>
+                        ASCHALEW<br>
+                        <span class="gradient-text">GIZAW.</span>
+                    </h1>
+
+                    <div class="hero-role">
+                        <span class="role-line"></span>
+                        FULL-STACK DEVELOPER
+                    </div>
+
+                    <div class="typing-box">
+                        <span id="typingText"></span><span class="typing-cursor">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        I explore the intersection of creativity and technology,
+                        turning ideas into meaningful digital experiences through
+                        programming, innovation, and continuous learning.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore Projects <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Contact Me <i class="fa-regular fa-paper-plane"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-social">
+                        <span>CONNECT WITH ME</span>
+                        <a href="https://t.me/AschalewGizaw" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#contact" aria-label="Email contact"><i class="fa-regular fa-envelope"></i></a>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="hero-image-wrapper">
+
+                        <div class="image-orbit orbit-one"></div>
+                        <div class="image-orbit orbit-two"></div>
+
+                        <div class="hero-image">
+                            <img src="Aschalew.jpg" alt="Portrait of Aschalew Gizaw" fetchpriority="high">
+                        </div>
+
+                        <div class="floating-tag tag-code">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Creative Coding</span>
+                        </div>
+
+                        <div class="floating-tag tag-tech">
+                            <i class="fa-solid fa-microchip"></i>
+                            <span>Technology</span>
+                        </div>
+
+                        <div class="floating-symbol symbol-one">&lt;/&gt;</div>
+                        <div class="floating-symbol symbol-two">{ }</div>
+                        <div class="floating-symbol symbol-three">01</div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </section>
+
+        <!-- ABOUT -->
+
+        <section class="section about-section" id="about">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">01 / DISCOVER ME</span>
+                    <h2>ABOUT <span class="gradient-text">MYSELF</span></h2>
+                    <p>A little introduction to my digital journey.</p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-image-card reveal">
+                        <img src=" me.jpg" alt="Aschalew Gizaw personal photograph" loading="lazy">
+                        <div class="image-caption">
+                            <span>ASCHALEW GIZAW</span>
+                            <span>CREATIVE MINDSET</span>
+                        </div>
+                    </div>
+
+                    <div class="about-content reveal">
+                        <span class="small-highlight">WHO AM I?</span>
+
+                        <h3>Curiosity drives me.<br><span class="gradient-text">Technology inspires me.</span></h3>
+
+                        <p>
+                            My name is Aschalew Gizaw. I am a passionate developer
+                            with a strong interest in programming, technology,
+                            web development, and software engineering. I enjoy
+                            discovering how digital products work and exploring
+                            how creative ideas can become useful technological
+                            solutions.
+                        </p>
+
+                        <p>
+                            My journey in technology is driven by curiosity and
+                            a desire to understand how things are built. I enjoy
+                            working with HTML, CSS, JavaScript, Python, and SQL.
+                            Through these technologies, I explore website
+                            development, programming logic, interactive
+                            interfaces, and data management.
+                        </p>
+
+                        <p>
+                            My future goal is to continue learning software
+                            engineering, strengthen my programming knowledge,
+                            and develop innovative applications that solve
+                            real-world problems. I believe that becoming a
+                            better developer requires patience, experimentation,
+                            creativity, and consistent learning.
+                        </p>
+
+                        <p>
+                            I enjoy exploring emerging technologies, creating
+                            websites, solving programming challenges, and
+                            improving my technical abilities. I see every
+                            challenge as an opportunity to learn something
+                            new and every idea as a possibility to create
+                            something meaningful.
+                        </p>
+
+                        <p>
+                            Beyond writing code, I value creative problem
+                            solving, independent learning, and the ability
+                            to transform complex ideas into simple digital
+                            experiences. My vision is to grow into a skilled
+                            software engineer who contributes useful,
+                            accessible, and innovative solutions to the
+                            digital world.
+                        </p>
+
+                        <div class="about-facts">
+                            <div class="fact-card">
+                                <i class="fa-solid fa-code"></i>
+                                <div><strong>Programming</strong><span>Continuous Learning</span></div>
+                            </div>
+                            <div class="fact-card">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                <div><strong>Innovation</strong><span>Creative Thinking</span></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="interest-grid reveal">
+                    <div class="interest-card"><i class="fa-solid fa-laptop-code"></i><span>Software Engineering</span></div>
+                    <div class="interest-card"><i class="fa-solid fa-globe"></i><span>Web Development</span></div>
+                    <div class="interest-card"><i class="fa-solid fa-code"></i><span>Programming</span></div>
+                    <div class="interest-card"><i class="fa-solid fa-brain"></i><span>Computer Science</span></div>
+                    <div class="interest-card"><i class="fa-solid fa-rocket"></i><span>Technology Innovation</span></div>
+                    <div class="interest-card"><i class="fa-solid fa-puzzle-piece"></i><span>Problem Solving</span></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+
+        <section class="section projects-section" id="projects">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">02 / MY WORK</span>
+                    <h2>SELECTED <span class="gradient-text">PROJECTS</span></h2>
+                    <p>A collection of projects and experiments from my development journey.</p>
+                </div>
+
+                <div class="project-grid">
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Modern school website workspace" loading="lazy">
+                            <span class="project-number">01</span>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">WEB DEVELOPMENT</span>
+                            <h3>School Website</h3>
+                            <p>A website project focused on presenting school information and providing a digital space for an educational community.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="#contact" class="project-link">Project Details <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85" alt="Personal portfolio website displayed on a screen" loading="lazy">
+                            <span class="project-number">02</span>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">PERSONAL DEVELOPMENT</span>
+                            <h3>My Personal Portfolio</h3>
+                            <p>A personal digital portfolio concept designed to showcase my interests, skills, programming journey, and projects.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="#home" class="project-link">Explore Portfolio <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85" alt="Data statistics and analytics dashboard" loading="lazy">
+                            <span class="project-number">03</span>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">DATA PRESENTATION</span>
+                            <h3>Statistic Website</h3>
+                            <p>A project concept exploring the presentation of statistical information through a structured digital interface.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="#contact" class="project-link">Project Details <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=85" alt="Modern dynamic website interface" loading="lazy">
+                            <span class="project-number">04</span>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">WEB TECHNOLOGY</span>
+                            <h3>Dynamic Website</h3>
+                            <p>A website project exploring interactive interfaces and dynamic behavior using frontend programming techniques.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="#contact" class="project-link">Project Details <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card placeholder-card reveal">
+                        <div class="placeholder-icon"><i class="fa-solid fa-plus"></i></div>
+                        <div class="project-info">
+                            <span class="project-type">FUTURE PROJECT</span>
+                            <h3>Project 05</h3>
+                            <p>An editable project entry. Replace this content with the actual project name and description.</p>
+                            <div class="tech-tags"><span>EDITABLE</span><span>PLACEHOLDER</span></div>
+                            <a href="#contact" class="project-link">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card placeholder-card reveal">
+                        <div class="placeholder-icon"><i class="fa-solid fa-plus"></i></div>
+                        <div class="project-info">
+                            <span class="project-type">FUTURE PROJECT</span>
+                            <h3>Project 06</h3>
+                            <p>An editable project entry. Add your real project details when available.</p>
+                            <div class="tech-tags"><span>EDITABLE</span><span>PLACEHOLDER</span></div>
+                            <a href="#contact" class="project-link">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card placeholder-card reveal">
+                        <div class="placeholder-icon"><i class="fa-solid fa-plus"></i></div>
+                        <div class="project-info">
+                            <span class="project-type">FUTURE PROJECT</span>
+                            <h3>Project 07</h3>
+                            <p>An editable project entry for another project from my development journey.</p>
+                            <div class="tech-tags"><span>EDITABLE</span><span>PLACEHOLDER</span></div>
+                            <a href="#contact" class="project-link">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card placeholder-card reveal">
+                        <div class="placeholder-icon"><i class="fa-solid fa-plus"></i></div>
+                        <div class="project-info">
+                            <span class="project-type">FUTURE PROJECT</span>
+                            <h3>Project 08</h3>
+                            <p>An editable project entry for future work and experiments.</p>
+                            <div class="tech-tags"><span>EDITABLE</span><span>PLACEHOLDER</span></div>
+                            <a href="#contact" class="project-link">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+
+        <section class="section skills-section" id="skills">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">03 / TECHNOLOGY</span>
+                    <h2>MY <span class="gradient-text">SKILLS</span></h2>
+                    <p>Explore the technologies that shape my programming journey.</p>
+                </div>
+
+                <div class="skills-intro reveal">
+                    <div>
+                        <span class="small-highlight">INTERACTIVE EXPERIENCE</span>
+                        <h3>Code is my <span class="gradient-text">creative language.</span></h3>
+                        <p>Click any floating card to explore the technology.</p>
+                    </div>
+                    <button class="btn btn-reset" id="resetCards">
+                        <i class="fa-solid fa-rotate-left"></i> RESET CARDS ↻
+                    </button>
+                </div>
+
+                <div class="skills-stage" id="skillsStage">
+
+                    <button class="skill-card skill-html" data-skill="html" aria-label="Explore HTML5">
+                        <span class="skill-icon"><i class="fa-brands fa-html5"></i></span>
+                        <strong>HTML5</strong>
+                        <small>STRUCTURE</small>
+                        <span class="skill-glow"></span>
+                    </button>
+
+                    <button class="skill-card skill-css" data-skill="css" aria-label="Explore CSS3">
+                        <span class="skill-icon"><i class="fa-brands fa-css3-alt"></i></span>
+                        <strong>CSS3</strong>
+                        <small>DESIGN</small>
+                        <span class="skill-glow"></span>
+                    </button>
+
+                    <button class="skill-card skill-js" data-skill="javascript" aria-label="Explore JavaScript">
+                        <span class="skill-icon"><i class="fa-brands fa-js"></i></span>
+                        <strong>JavaScript</strong>
+                        <small>INTERACTION</small>
+                        <span class="skill-glow"></span>
+                    </button>
+
+                    <button class="skill-card skill-python" data-skill="python" aria-label="Explore Python">
+                        <span class="skill-icon"><i class="fa-brands fa-python"></i></span>
+                        <strong>Python</strong>
+                        <small>PROGRAMMING</small>
+                        <span class="skill-glow"></span>
+                    </button>
+
+                    <button class="skill-card skill-sql" data-skill="sql" aria-label="Explore SQL">
+                        <span class="skill-icon"><i class="fa-solid fa-database"></i></span>
+                        <strong>SQL</strong>
+                        <small>DATA</small>
+                        <span class="skill-glow"></span>
+                    </button>
+
+                    <div class="stage-center">
+                        <span>AG<span class="yellow-dot">.</span></span>
+                        <small>MY TECH WORLD</small>
+                    </div>
+
+                </div>
+
+                <div class="skill-detail" id="skillDetail" aria-live="polite" hidden>
+                    <button class="detail-close" id="detailClose" aria-label="Close skill information">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+
+                    <div class="detail-heading">
+                        <div class="detail-icon" id="detailIcon"></div>
+                        <div>
+                            <span class="small-highlight">TECHNOLOGY DEEP DIVE</span>
+                            <h3 id="detailTitle"></h3>
+                        </div>
+                    </div>
+
+                    <div class="detail-description" id="detailDescription"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ME -->
+
+        <section class="section me-section" id="me">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">04 / PERSONAL PROFILE</span>
+                    <h2>MORE <span class="gradient-text">ABOUT ME</span></h2>
+                    <p>My identity, interests, and vision.</p>
+                </div>
+
+                <div class="me-grid">
+
+                    <div class="me-photo reveal">
+                        <div class="me-photo-ring">
+                            <img src="me.jpg" alt="Aschalew Gizaw personal profile" loading="lazy">
+                        </div>
+                        <div class="photo-decoration">AG.</div>
+                    </div>
+
+                    <div class="me-content reveal">
+                        <span class="small-highlight">THE PERSON BEHIND THE CODE</span>
+                        <h3>Learning today.<br><span class="gradient-text">Building tomorrow.</span></h3>
+
+                        <p>
+                            I am Aschalew Gizaw, a developer who enjoys learning
+                            how technology works and creating digital experiences.
+                            My interests include programming, software engineering,
+                            web development, and computer science.
+                        </p>
+
+                        <p>
+                            I want to keep expanding my knowledge, exploring new
+                            ideas, and developing useful solutions through
+                            technology. My journey is about curiosity,
+                            improvement, and creativity.
+                        </p>
+
+                        <div class="personal-info">
+
+                            <div class="info-row">
+                                <i class="fa-solid fa-user"></i>
+                                <div><span>Full Name</span><strong>Aschalew Gizaw</strong></div>
+                            </div>
+
+                            <div class="info-row">
+                                <i class="fa-solid fa-laptop-code"></i>
+                                <div><span>Profession</span><strong>Full-Stack Developer</strong></div>
+                            </div>
+
+                            <div class="info-row">
+                                <i class="fa-solid fa-earth-africa"></i>
+                                <div><span>Country</span><strong>Ethiopia</strong></div>
+                            </div>
+
+                            <div class="info-row">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div><span>Region</span><strong>Oromia</strong></div>
+                            </div>
+
+                            <div class="info-row">
+                                <i class="fa-solid fa-map"></i>
+                                <div><span>Zone</span><strong>Arsii Zone</strong></div>
+                            </div>
+
+                            <div class="info-row">
+                                <i class="fa-solid fa-house"></i>
+                                <div><span>Wereda / Kebele</span><strong>Aseko Wereda / 01</strong></div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="goals-grid reveal">
+                    <div class="goal-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <h4>Continuous Learning</h4>
+                        <p>Expanding my knowledge and understanding of software engineering.</p>
+                    </div>
+                    <div class="goal-card">
+                        <i class="fa-solid fa-rocket"></i>
+                        <h4>Innovation</h4>
+                        <p>Exploring new ideas and building meaningful digital solutions.</p>
+                    </div>
+                    <div class="goal-card">
+                        <i class="fa-solid fa-code-branch"></i>
+                        <h4>Creative Development</h4>
+                        <p>Combining programming and creativity to solve problems.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+
+        <section class="section contact-section" id="contact">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">05 / GET IN TOUCH</span>
+                    <h2>LET'S <span class="gradient-text">CONNECT</span></h2>
+                    <p>Have a question, an idea, or simply want to connect?</p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-info reveal">
+                        <span class="small-highlight">CONTACT INFORMATION</span>
+                        <h3>Let's start a <span class="gradient-text">conversation.</span></h3>
+                        <p>
+                            Send me a message through Telegram. Your message
+                            will be prepared for you, and you can review and
+                            manually send it.
+                        </p>
+
+                        <a href="https://t.me/AschalewGizaw" target="_blank" rel="noopener noreferrer" class="contact-method">
+                            <span class="contact-icon"><i class="fa-brands fa-telegram"></i></span>
+                            <div><span>TELEGRAM</span><strong>@AschalewGizaw</strong></div>
+                            <i class="fa-solid fa-arrow-up-right-from-square method-arrow"></i>
+                        </a>
+
+                        <div class="contact-method">
+                            <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                            <div><span>LOCATION</span><strong>Aseko, Oromia, Ethiopia</strong></div>
+                        </div>
+
+                        <div class="telegram-note">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <p>Telegram will open with your prepared message. You must press Send yourself.</p>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal" id="contactForm" novalidate>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" name="name" placeholder="Your name" maxlength="80" autocomplete="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" maxlength="254" autocomplete="email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What is this about?" maxlength="120" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Write your message here..." maxlength="3000" required></textarea>
+                        </div>
+
+                        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+
+                        <button type="submit" class="btn btn-primary send-btn">
+                            SEND MESSAGE <i class="fa-brands fa-telegram"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <!-- SOCIAL MEDIA -->
+
+                <div class="social-section reveal">
+                    <h3>FIND ME <span class="gradient-text">ONLINE</span></h3>
+
+                    <div class="social-grid">
+
+                        <a href="https://t.me/AschalewGizaw" target="_blank" rel="noopener noreferrer" class="social-card">
+                            <i class="fa-brands fa-telegram"></i>
+                            <span>Telegram</span>
+                        </a>
+
+                        <a href="#contact" class="social-card configurable-social" data-social="github">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+
+                        <a href="#contact" class="social-card configurable-social" data-social="linkedin">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <a href="#contact" class="social-card configurable-social" data-social="facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+
+                        <a href="#contact" class="social-card configurable-social" data-social="instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+
+                        <a href="#contact" class="social-card configurable-social" data-social="youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    <a href="#home" class="logo">AG<span>.</span></a>
+                    <h3>ASCHALEW GIZAW</h3>
+                    <p>FULL-STACK DEVELOPER</p>
+                    <p class="footer-description">Creativity meets technology. Building the future through code.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>QUICK LINKS</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#me">Me</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="footer-connect">
+                    <h4>CONNECT</h4>
+                    <a href="https://t.me/AschalewGizaw" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-telegram"></i> @AschalewGizaw
+                    </a>
+                    <p>Let's create something meaningful.</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Aschalew Gizaw. All Rights Reserved.</p>
+                <p>Designed with <span class="yellow-dot">♥</span> and Code.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
